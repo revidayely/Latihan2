@@ -1,0 +1,85 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HORIZONE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wdth,wght@75,200..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+<script type="module" src="script.js"></script>
+ 
+</head>
+<body>
+  <nav>
+    <div class="logo-container">
+      <img src="Asset/horizone.png" alt="Car Dealership logo featuring a sleek modern car icon with gradient blue color scheme" class="logo-img" />
+      <span class="logo-text">HORIZONE</span>
+    </div>
+    <ul>
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="About Us.html">About</a></li>
+      <li><a href="Product.html">Cars</a></li>
+      <li><a href="Contact us.html">Contact</a></li>
+    </ul>
+  </nav>
+
+<section class="Banner"> 
+  <img src="Asset/pascal-frei-n_hg-soedko-unsplash.jpg" 
+       alt="Showroom Image 1" 
+       class="gambar-banner" />
+  <div class="Overlay"></div>
+  <div class="isi-banner">
+    <h1 class="tulisan-banner">DRIVE YOUR DREAMS</h1>
+    <h2 class="tulisan-banner2">WITH HORIZONE PREMIUM SHOWROOM</h2>
+    <a href="Product.html" class="button-banner">Lihat Produk</a>
+  </div>
+</section>
+
+  <h2>WELCOME TO HORIZONE</h2>
+  <p>ALL YOUR DREAM CARS IN ONE PLACE</p>
+
+  <section class="company-info">
+    <h2>Sejarah Perusahaan</h2>
+    <p>
+      HORIZONE didirikan pada tahun 2010 dengan tujuan menghadirkan pengalaman membeli mobil yang premium dan terpercaya bagi para pelanggan. Berawal dari sebuah showroom kecil, kini HORIZONE telah berkembang menjadi salah satu dealer mobil terkemuka dengan berbagai pilihan mobil impian dari berbagai merek ternama.
+    </p>
+
+    <h2>Visi</h2>
+    <p>
+      Menjadi showroom mobil premium terdepan yang memberikan layanan terbaik dan inovasi terkini untuk memenuhi kebutuhan pelanggan di seluruh Indonesia.
+    </p>
+
+    <h2>Misi</h2>
+    <ul>
+      <li>Menyediakan berbagai pilihan mobil berkualitas dengan harga kompetitif.</li>
+      <li>Memberikan pelayanan pelanggan yang ramah, profesional, dan responsif.</li>
+      <li>Membangun hubungan jangka panjang dengan pelanggan melalui kepercayaan dan kepuasan.</li>
+      <li>Terus berinovasi dalam teknologi dan layanan untuk meningkatkan pengalaman pelanggan.</li>
+    </ul>
+  </section>
+
+  <footer style="text-align: center; padding: 20px;">
+    <p>&copy; 2025 HORIZONE. All rights reserved.</p>
+  </footer>
+
+
+  <button onclick="topFunction()" id="backToTop" title="Kembali ke atas">↑</button>
+
+  <script>
+    let mybutton = document.getElementById("backToTop");
+
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        mybutton.style.display = "block";
+      } else {
+        mybutton.style.display = "none";
+      }
+    };
+
+    function topFunction() {
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+  </script>
+</body>
+</html>
